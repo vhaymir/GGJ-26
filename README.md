@@ -57,6 +57,20 @@ Masks appear inside rooms using a blinking visibility system.
 
 ---
 
+<div align="center">
+
+## 🕹️ Global Game Jam 2026
+
+**Theme: Mask 🎭**
+
+Built by a newly formed team of developers, artists and designers.
+
+[![View on Global Game Jam](https://img.shields.io/badge/View_our_game-Global_Game_Jam_2026-FF9933?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=138808)](https://globalgamejam.org/games/2026/reclamation-1947-4)
+
+</div>
+
+---
+
 ## ⚠️ Project Status
 
 This project is an unfinished project created during **Global Game Jam 2026**.
